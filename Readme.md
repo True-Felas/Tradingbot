@@ -35,7 +35,7 @@ Para ejecutar el proyecto es necesario tener instalado Python 3 y Git.
 Primero, clonamos el repositorio:
 
 ```bash
-git clone https://github.com/True-Felas/
+git clone https://github.com/True-Felas/Tradingbot
 ```
 
 Accedemos a la carpeta:
