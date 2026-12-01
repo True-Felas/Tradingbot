@@ -1,0 +1,14 @@
+# Datos descargados o procesados
+data/raw/
+data/processed/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Informes y resultados generados
+reports/generated/
